@@ -1,0 +1,13 @@
+{
+  "components": [
+    {
+      "delegateClass": "UniWebViewElementRegister"
+    },
+    {
+      "delegateClass": "UniInputElementRegister"
+    },
+    {
+      "delegateClass": "UniTextareaElementRegister"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+/* Begin PBXBuildFile section */
+        A10000000000000000000001 = {isa = PBXBuildFile; fileRef = A20000000000000000000001; };
+        A10000000000000000000002 = {isa = PBXBuildFile; fileRef = A20000000000000000000002; };
+        A10000000000000000000003 = {isa = PBXBuildFile; fileRef = A20000000000000000000003; };
+        A10000000000000000000004 = {isa = PBXBuildFile; fileRef = A20000000000000000000004; };
+        A10000000000000000000011 = {isa = PBXBuildFile; fileRef = A20000000000000000000011; };
+        A10000000000000000000012 = {isa = PBXBuildFile; fileRef = A20000000000000000000012; };
+        A10000000000000000000013 = {isa = PBXBuildFile; fileRef = A20000000000000000000013; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+        A20000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = index.swift; path = "../../unpackage/resources/app-ios/uni_modules/lisitede-deviceinfo/utssdk/app-ios/src/index.swift"; sourceTree = SOURCE_ROOT; };
+        A20000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DeviceInfoEntry.swift; path = "../../unpackage/resources/app-ios/uni_modules/lisitede-deviceinfo/utssdk/app-ios/src/DeviceInfoEntry.swift"; sourceTree = SOURCE_ROOT; };
+        A20000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DeviceInfoRepository.swift; path = "../../unpackage/resources/app-ios/uni_modules/lisitede-deviceinfo/utssdk/app-ios/src/DeviceInfoRepository.swift"; sourceTree = SOURCE_ROOT; };
+        A20000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BuildInfoCollector.swift; path = "../../unpackage/resources/app-ios/uni_modules/lisitede-deviceinfo/utssdk/app-ios/src/collectors/BuildInfoCollector.swift"; sourceTree = SOURCE_ROOT; };
+        A20000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = DCloudUniappRuntime.xcframework; path = "../.sdk/sdk-5.34/UniAppXSDK-iOS-Vapor@5.34/SDK/libs/DCloudUniappRuntime.xcframework"; sourceTree = SOURCE_ROOT; };
+        A20000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = DCloudUTSFoundation.xcframework; path = "../.sdk/sdk-5.34/UniAppXSDK-iOS-Vapor@5.34/SDK/libs/DCloudUTSFoundation.xcframework"; sourceTree = SOURCE_ROOT; };
+        A20000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = DCloudUTSExtAPI.xcframework; path = "../uts-ext-api/build/DCloudUTSExtAPI.xcframework"; sourceTree = SOURCE_ROOT; };
+        A20000000000000000000020 = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = unimoduleLisitedeDeviceinfo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+/* Begin PBXGroup section */
+        A30000000000000000000001 = {isa = PBXGroup; children = (A30000000000000000000002, A30000000000000000000003, A30000000000000000000004); sourceTree = "<group>"; };
+        A30000000000000000000002 = {isa = PBXGroup; children = (A20000000000000000000001, A20000000000000000000002, A20000000000000000000003, A20000000000000000000004); name = "HBuilderX exported sources"; sourceTree = "<group>"; };
+        A30000000000000000000003 = {isa = PBXGroup; children = (A20000000000000000000011, A20000000000000000000012, A20000000000000000000013); name = Frameworks; sourceTree = "<group>"; };
+        A30000000000000000000004 = {isa = PBXGroup; children = (A20000000000000000000020); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXSourcesBuildPhase section */
+        A40000000000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003, A10000000000000000000004); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin PBXFrameworksBuildPhase section */
+        A40000000000000000000002 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000011, A10000000000000000000012, A10000000000000000000013); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXNativeTarget section */
+        A50000000000000000000001 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A70000000000000000000002;
+            buildPhases = (A40000000000000000000001, A40000000000000000000002);
+            buildRules = ();
+            dependencies = ();
+            name = unimoduleLisitedeDeviceinfo;
+            productName = unimoduleLisitedeDeviceinfo;
+            productReference = A20000000000000000000020;
+            productType = "com.apple.product-type.framework";
+        };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+        A50000000000000000000002 = {
+            isa = PBXProject;
+            attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2700; };
+            buildConfigurationList = A70000000000000000000001;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = A30000000000000000000001;
+            productRefGroup = A30000000000000000000004;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A50000000000000000000001);
+        };
+/* End PBXProject section */
+/* Begin XCBuildConfiguration section */
+        A60000000000000000000001 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+                SDKROOT = iphoneos;
+                SWIFT_VERSION = 5.0;
+            };
+            name = Debug;
+        };
+        A60000000000000000000002 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+                CLANG_ENABLE_MODULES = YES;
+                CODE_SIGN_STYLE = Automatic;
+                DEFINES_MODULE = YES;
+                DYLIB_COMPATIBILITY_VERSION = 1;
+                DYLIB_CURRENT_VERSION = 1;
+                DYLIB_INSTALL_NAME_BASE = "@rpath";
+                ENABLE_MODULE_VERIFIER = NO;
+                FRAMEWORK_SEARCH_PATHS = ("$(inherited)", "../.sdk/sdk-5.34/UniAppXSDK-iOS-Vapor@5.34/SDK/libs", "../uts-ext-api/build");
+                GENERATE_INFOPLIST_FILE = YES;
+                INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+                MACH_O_TYPE = mh_dylib;
+                OTHER_LDFLAGS = "-ObjC";
+                PRODUCT_BUNDLE_IDENTIFIER = com.lisitede.preset.deviceinfo;
+                PRODUCT_MODULE_NAME = unimoduleLisitedeDeviceinfo;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SKIP_INSTALL = YES;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+        A70000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (A60000000000000000000001); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+        A70000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (A60000000000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+/* End XCConfigurationList section */
+    };
+    rootObject = A50000000000000000000002;
+}
