@@ -1,0 +1,331 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C0000000000000000000041 /* DeviceInfo in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000009; };
+		1C0000000000000000000042 /* DeviceInfo in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000009; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1C0000000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000006 /* AppDelegate.swift */; };
+		1C0000000000000000000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000007 /* SceneDelegate.swift */; };
+		1C0000000000000000000011 /* DCloudUniappRuntime.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000001 /* DCloudUniappRuntime.xcframework */; };
+		1C0000000000000000000012 /* DCloudUTSFoundation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000002 /* DCloudUTSFoundation.xcframework */; };
+		1C0000000000000000000013 /* DCloudUniExtComponent.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000003 /* DCloudUniExtComponent.xcframework */; };
+		1C0000000000000000000014 /* SDWebImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000004 /* SDWebImage.xcframework */; };
+		1C0000000000000000000015 /* KSCrash.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000005 /* KSCrash.xcframework */; };
+		1C0000000000000000000016 /* DCloudDebugServe.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000006 /* DCloudDebugServe.xcframework */; };
+		1C0000000000000000000017 /* DCloudUTSExtAPI.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000007 /* DCloudUTSExtAPI.xcframework */; };
+		1C0000000000000000000021 /* DCloudUniappRuntime.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000001 /* DCloudUniappRuntime.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1C0000000000000000000022 /* DCloudUTSFoundation.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000002 /* DCloudUTSFoundation.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1C0000000000000000000023 /* DCloudUniExtComponent.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000003 /* DCloudUniExtComponent.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1C0000000000000000000024 /* SDWebImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000004 /* SDWebImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1C0000000000000000000025 /* KSCrash.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000005 /* KSCrash.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1C0000000000000000000026 /* DCloudDebugServe.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000006 /* DCloudDebugServe.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1C0000000000000000000027 /* DCloudUTSExtAPI.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1B0000000000000000000007 /* DCloudUTSExtAPI.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1C0000000000000000000031 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000009 /* Assets.xcassets */; };
+		1C0000000000000000000032 /* uni-app-x in Resources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000000A /* uni-app-x */; };
+		1C0000000000000000000033 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000013 /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1D0000000000000000000003 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				1C0000000000000000000042 /* DeviceInfo in Embed Frameworks */,
+				1C0000000000000000000021 /* DCloudUniappRuntime.xcframework in Embed Frameworks */,
+				1C0000000000000000000022 /* DCloudUTSFoundation.xcframework in Embed Frameworks */,
+				1C0000000000000000000023 /* DCloudUniExtComponent.xcframework in Embed Frameworks */,
+				1C0000000000000000000024 /* SDWebImage.xcframework in Embed Frameworks */,
+				1C0000000000000000000025 /* KSCrash.xcframework in Embed Frameworks */,
+				1C0000000000000000000026 /* DCloudDebugServe.xcframework in Embed Frameworks */,
+				1C0000000000000000000027 /* DCloudUTSExtAPI.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1B0000000000000000000009 /* unimoduleLisitedeDeviceinfo.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = unimoduleLisitedeDeviceinfo.xcframework; path = "../uts-deviceinfo/build/unimoduleLisitedeDeviceinfo.xcframework"; sourceTree = "<group>"; };
+		1A0000000000000000000004 /* PresetApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PresetApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0000000000000000000006 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1A0000000000000000000007 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		1A0000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A0000000000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A000000000000000000000A /* uni-app-x */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "uni-app-x"; sourceTree = "<group>"; };
+		1A0000000000000000000013 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		1B0000000000000000000001 /* DCloudUniappRuntime.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = DCloudUniappRuntime.xcframework; path = "../.sdk/sdk-5.34/UniAppXSDK-iOS-Vapor@5.34/SDK/libs/DCloudUniappRuntime.xcframework"; sourceTree = "<group>"; };
+		1B0000000000000000000002 /* DCloudUTSFoundation.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = DCloudUTSFoundation.xcframework; path = "../.sdk/sdk-5.34/UniAppXSDK-iOS-Vapor@5.34/SDK/libs/DCloudUTSFoundation.xcframework"; sourceTree = "<group>"; };
+		1B0000000000000000000003 /* DCloudUniExtComponent.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = DCloudUniExtComponent.xcframework; path = "../.sdk/sdk-5.34/UniAppXSDK-iOS-Vapor@5.34/SDK/libs/DCloudUniExtComponent.xcframework"; sourceTree = "<group>"; };
+		1B0000000000000000000004 /* SDWebImage.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SDWebImage.xcframework; path = "../.sdk/sdk-5.34/UniAppXSDK-iOS-Vapor@5.34/SDK/libs/SDWebImage.xcframework"; sourceTree = "<group>"; };
+		1B0000000000000000000005 /* KSCrash.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = KSCrash.xcframework; path = "../.sdk/sdk-5.34/UniAppXSDK-iOS-Vapor@5.34/SDK/libs/KSCrash.xcframework"; sourceTree = "<group>"; };
+		1B0000000000000000000006 /* DCloudDebugServe.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = DCloudDebugServe.xcframework; path = "../.sdk/sdk-5.34/UniAppXSDK-iOS-Vapor@5.34/SDK/libs/DCloudDebugServe.xcframework"; sourceTree = "<group>"; };
+		1B0000000000000000000007 /* DCloudUTSExtAPI.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = DCloudUTSExtAPI.xcframework; path = "../uts-ext-api/build/DCloudUTSExtAPI.xcframework"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D0000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C0000000000000000000041 /* DeviceInfo in Frameworks */,
+				1C0000000000000000000011 /* DCloudUniappRuntime.xcframework in Frameworks */,
+				1C0000000000000000000012 /* DCloudUTSFoundation.xcframework in Frameworks */,
+				1C0000000000000000000013 /* DCloudUniExtComponent.xcframework in Frameworks */,
+				1C0000000000000000000014 /* SDWebImage.xcframework in Frameworks */,
+				1C0000000000000000000015 /* KSCrash.xcframework in Frameworks */,
+				1C0000000000000000000016 /* DCloudDebugServe.xcframework in Frameworks */,
+				1C0000000000000000000017 /* DCloudUTSExtAPI.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000012 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000002 /* PresetApp */,
+				1B0000000000000000000008 /* Frameworks */,
+				1A0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000002 /* PresetApp */ = {
+			isa = PBXGroup;
+			children = (
+				1A000000000000000000000A /* uni-app-x */,
+				1A0000000000000000000006 /* AppDelegate.swift */,
+				1A0000000000000000000009 /* Assets.xcassets */,
+				1A0000000000000000000013 /* Main.storyboard */,
+				1A0000000000000000000008 /* Info.plist */,
+				1A0000000000000000000007 /* SceneDelegate.swift */,
+			);
+			path = PresetApp;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000004 /* PresetApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1B0000000000000000000008 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1B0000000000000000000009 /* unimoduleLisitedeDeviceinfo.xcframework */,
+				1B0000000000000000000001 /* DCloudUniappRuntime.xcframework */,
+				1B0000000000000000000002 /* DCloudUTSFoundation.xcframework */,
+				1B0000000000000000000003 /* DCloudUniExtComponent.xcframework */,
+				1B0000000000000000000004 /* SDWebImage.xcframework */,
+				1B0000000000000000000005 /* KSCrash.xcframework */,
+				1B0000000000000000000006 /* DCloudDebugServe.xcframework */,
+				1B0000000000000000000007 /* DCloudUTSExtAPI.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A000000000000000000000B /* PresetApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A000000000000000000000F /* Build configuration list for PBXNativeTarget "PresetApp" */;
+			buildPhases = (
+				1D0000000000000000000001 /* Sources */,
+				1D0000000000000000000002 /* Frameworks */,
+				1D0000000000000000000003 /* Embed Frameworks */,
+				1D0000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PresetApp;
+			productName = PresetApp;
+			productReference = 1A0000000000000000000004 /* PresetApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					1A000000000000000000000B = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = 1A000000000000000000000C /* Build configuration list for PBXProject "PresetApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A0000000000000000000012;
+			productRefGroup = 1A0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A000000000000000000000B /* PresetApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1D0000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C0000000000000000000031 /* Assets.xcassets in Resources */,
+				1C0000000000000000000033 /* Main.storyboard in Resources */,
+				1C0000000000000000000032 /* uni-app-x in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C0000000000000000000001 /* AppDelegate.swift in Sources */,
+				1C0000000000000000000002 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1A0000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PresetApp/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lisitede.preset.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PresetApp/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.lisitede.preset.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A000000000000000000000C /* Build configuration list for PBXProject "PresetApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A000000000000000000000D /* Debug */,
+				1A000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A000000000000000000000F /* Build configuration list for PBXNativeTarget "PresetApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000010 /* Debug */,
+				1A0000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A0000000000000000000001 /* Project object */;
+}
