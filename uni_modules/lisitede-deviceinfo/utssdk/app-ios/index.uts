@@ -1,0 +1,22 @@
+import { DeviceInfoEntry, GetDeviceInfoSync } from "../interface.uts";
+import { NSDictionary } from "Foundation";
+
+export { DeviceInfoEntry } from "../interface.uts";
+
+/** 同模块 Swift 类由混编机制解析，不通过手写 JSON 协议传递数据。 */
+export const getDeviceInfoSync: GetDeviceInfoSync = function (): DeviceInfoEntry[] {
+  const repository = new DeviceInfoRepository();
+  const entries: DeviceInfoEntry[] = [];
+
+  repository.getProfile().forEach((entry) => {
+    // Foundation 对象作为每个条目的传输载体，公开结果仍是 DeviceInfoEntry[]。
+    const data = { key: entry.key, value: entry.value, label: entry.label } as UTSJSONObject;
+    entries.push(data.toMap() as NSDictionary);
+  });
+  repository.getFingerprint().forEach((entry) => {
+    const data = { key: entry.key, value: entry.value, label: entry.label } as UTSJSONObject;
+    entries.push(data.toMap() as NSDictionary);
+  });
+
+  return entries;
+};

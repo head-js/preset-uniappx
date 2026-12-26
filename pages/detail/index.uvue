@@ -1,6 +1,36 @@
 <script setup lang="ts">
+import { ref } from "vue";
 import { onShow } from "@dcloudio/uni-app";
 import { syncCustomTabBar } from "@/utils/custom-tab-bar";
+
+// #ifdef APP-ANDROID || APP-IOS
+import { getDeviceInfoSync, type DeviceInfoEntry } from "@/uni_modules/lisitede-deviceinfo";
+
+const deviceInfoEntries = ref<DeviceInfoEntry[]>([]);
+const deviceInfoError = ref("");
+const deviceInfoRead = ref(false);
+
+function readNativeDeviceInfo() {
+  deviceInfoError.value = "";
+  deviceInfoRead.value = false;
+  deviceInfoEntries.value = [];
+  try {
+    const entries = getDeviceInfoSync();
+    if (entries.some((entry) =>
+      typeof entry.key !== "string" ||
+      typeof entry.value !== "string" ||
+      typeof entry.label !== "string"
+    )) {
+      throw new Error("Native bridge returned an invalid DeviceInfoEntry");
+    }
+    deviceInfoEntries.value = entries;
+    deviceInfoRead.value = true;
+    console.log("[DeviceInfoBridge] TS received", deviceInfoEntries.value);
+  } catch (error) {
+    deviceInfoError.value = error instanceof Error ? error.message : String(error);
+  }
+}
+// #endif
 
 onShow(() => {
   syncCustomTabBar();
@@ -11,6 +41,16 @@ onShow(() => {
   <view class="page">
     <text class="title">Detail</text>
     <text class="description">This is the application detail page.</text>
+    <!-- #ifdef APP-ANDROID || APP-IOS -->
+    <button class="action-btn" @click="readNativeDeviceInfo">Read Native Device Info</button>
+    <text v-if="deviceInfoError" class="error">{{ deviceInfoError }}</text>
+    <view v-if="deviceInfoRead" class="device-info">
+      <view v-for="entry in deviceInfoEntries" :key="entry.key" class="device-entry">
+        <text class="entry-label">{{ entry.label }} ({{ entry.key }})</text>
+        <text class="entry-value">{{ entry.value === "" ? '""' : entry.value }}</text>
+      </view>
+    </view>
+    <!-- #endif -->
   </view>
 </template>
 
@@ -33,5 +73,32 @@ onShow(() => {
   color: #646a73;
   font-size: 30rpx;
   line-height: 1.6;
+}
+
+.action-btn {
+  margin-top: 32rpx;
+}
+
+.device-info {
+  margin-top: 24rpx;
+}
+
+.device-entry {
+  margin-bottom: 24rpx;
+}
+
+.entry-label {
+  color: #646a73;
+  font-size: 26rpx;
+}
+
+.entry-value {
+  color: #1f2329;
+  font-size: 28rpx;
+}
+
+.error {
+  margin-top: 24rpx;
+  color: #dd524d;
 }
 </style>

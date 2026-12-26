@@ -1,0 +1,21 @@
+import { DeviceInfoEntry, GetDeviceInfoSync } from "../interface.uts";
+import { DeviceInfoRepository } from "com.lisitede.preset.deviceinfo";
+
+export { DeviceInfoEntry } from "../interface.uts";
+
+/** Kotlin Array 转为 UTS Array；原生模型不直接暴露给页面 JS。 */
+export const getDeviceInfoSync: GetDeviceInfoSync = function (): DeviceInfoEntry[] {
+  const repository = new DeviceInfoRepository();
+  const entries: DeviceInfoEntry[] = [];
+
+  const profile = Array.fromNative(repository.getProfile());
+  profile.forEach((entry) => {
+    entries.push({ key: entry.key, value: entry.value, label: entry.label });
+  });
+  const fingerprint = Array.fromNative(repository.getFingerprint());
+  fingerprint.forEach((entry) => {
+    entries.push({ key: entry.key, value: entry.value, label: entry.label });
+  });
+
+  return entries;
+};

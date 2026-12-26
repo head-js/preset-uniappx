@@ -1,0 +1,10 @@
+{
+  "id": "lisitede-deviceinfo",
+  "displayName": "Preset Device Info",
+  "version": "0.1.0",
+  "description": "Android / iOS device information bridge contract",
+  "dcloudext": {
+    "type": "uts"
+  },
+  "uni_modules": {}
+}

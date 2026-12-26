@@ -1,0 +1,26 @@
+/**
+ * 原生 / JS 边界使用框架可传输的对象承载每一条 DeviceInfoEntry，
+ * 避免自定义原生类在 HBuilderX 5.34 返回 JS 时丢失属性。
+ * 每项始终为 key / value / label 三个字符串；公开 TS 类型见 ../index.d.ts。
+ * 返回值仍是条目数组，不是以字段名为键的 Map。
+ */
+// #ifdef APP-IOS
+import { NSDictionary } from "Foundation";
+export type DeviceInfoEntry = NSDictionary;
+// #endif
+
+// #ifdef APP-ANDROID
+export type DeviceInfoEntry = UTSJSONObject;
+// #endif
+
+/**
+ * 公开契约：同步返回原生 Repo 提供的 DeviceInfoEntry 数组。
+ *
+ * 字段集合、顺序、值及 label 由原生实现决定，UTS 入口只做类型转换。
+ * 原生返回的空字符串保留为 ""，不额外过滤、排序或补齐条目。
+ * 原生调用失败不能通过构造空值结果来冒充成功。
+ *
+ * 原生 Repo 的实际同步 / 异步行为优先。若其入口为异步，需要调整此契约，
+ * 不得为满足同步签名而阻塞等待原生异步任务。
+ */
+export type GetDeviceInfoSync = () => DeviceInfoEntry[];
