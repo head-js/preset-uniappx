@@ -5,6 +5,41 @@ import { syncCustomTabBar } from "@/utils/custom-tab-bar";
 
 // #ifdef APP-ANDROID || APP-IOS
 import { getDeviceInfoSync, type DeviceInfoEntry } from "@/uni_modules/lisitede-deviceinfo";
+import { check, request, type PermissionReason } from "@/uni_modules/preset-permission";
+
+const permissionInput = ref('["LOCATION.COARSE.WHEN_IN_USE"]');
+const permissionResult = ref("");
+
+function runPermission(action: typeof check) {
+  try {
+    const permissions: unknown = JSON.parse(permissionInput.value);
+    if (!Array.isArray(permissions) || permissions.some((item) => typeof item !== "string")) {
+      throw new Error("Enter a JSON array of permission names.");
+    }
+    permissionResult.value = "Pending…";
+    action(
+      permissions,
+      (reasons) => showReasons("onGranted", reasons),
+      (reasons) => showReasons("onDenied", reasons),
+    );
+  } catch (error) {
+    permissionResult.value = String(error);
+    console.log("[PermissionBridge]", permissionResult.value);
+  }
+}
+
+function showReasons(callback: string, reasons: PermissionReason[]) {
+  permissionResult.value = callback + " " + JSON.stringify(reasons);
+  console.log("[PermissionBridge]", permissionResult.value);
+}
+
+function checkNativePermission() {
+  runPermission(check);
+}
+
+function requestNativePermission() {
+  runPermission(request);
+}
 
 const deviceInfoEntries = ref<DeviceInfoEntry[]>([]);
 const deviceInfoError = ref("");
@@ -42,6 +77,10 @@ onShow(() => {
     <text class="title">Detail</text>
     <text class="description">This is the application detail page.</text>
     <!-- #ifdef APP-ANDROID || APP-IOS -->
+    <input v-model="permissionInput" class="permission-input" />
+    <button class="action-btn" @click="checkNativePermission">Check Native Permission</button>
+    <button class="action-btn" @click="requestNativePermission">Request Native Permission</button>
+    <text class="permission-result">{{ permissionResult }}</text>
     <button class="action-btn" @click="readNativeDeviceInfo">Read Native Device Info</button>
     <text v-if="deviceInfoError" class="error">{{ deviceInfoError }}</text>
     <view v-if="deviceInfoRead" class="device-info">
@@ -77,6 +116,17 @@ onShow(() => {
 
 .action-btn {
   margin-top: 32rpx;
+}
+
+.permission-input {
+  margin-top: 24rpx;
+  padding: 16rpx;
+  background: #ffffff;
+}
+
+.permission-result {
+  margin-top: 16rpx;
+  font-size: 24rpx;
 }
 
 .device-info {

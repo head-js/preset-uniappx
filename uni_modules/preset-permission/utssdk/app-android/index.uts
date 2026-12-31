@@ -1,0 +1,50 @@
+import { PermissionOperation } from "../interface.uts";
+import { PermissionController, PermissionReason } from "com.lisitede.preset.android.permission";
+
+function transport(reasons: kotlin.Array<PermissionReason>): UTSJSONObject[] {
+  const values: UTSJSONObject[] = [];
+  reasons.forEach((item) => {
+    values.push({
+      permission: item.permission,
+      granted: item.granted,
+      reason: item.reason,
+      doNotAskAgain: item.doNotAskAgain,
+      skipRequest: item.skipRequest
+    });
+  });
+  return values;
+}
+
+export const check: PermissionOperation = function (permissions, onGranted, onDenied): UTSJSONObject | null {
+  const context = UTSAndroid.getAppContext();
+  if (context == null) {
+    return { name: "Error", message: "Android application context unavailable" };
+  }
+  try {
+    new PermissionController().check(context, permissions.toTypedArray(), (items) => {
+      onGranted(transport(items));
+    }, (items) => {
+      onDenied(transport(items));
+    });
+    return null;
+  } catch (error) {
+    return { name: error.javaClass.simpleName, message: error.message };
+  }
+};
+
+export const request: PermissionOperation = function (permissions, onGranted, onDenied): UTSJSONObject | null {
+  const activity = UTSAndroid.getUniActivity();
+  if (activity == null) {
+    return { name: "Error", message: "Android activity unavailable" };
+  }
+  try {
+    new PermissionController().request(activity, permissions.toTypedArray(), (items) => {
+      onGranted(transport(items));
+    }, (items) => {
+      onDenied(transport(items));
+    });
+    return null;
+  } catch (error) {
+    return { name: error.javaClass.simpleName, message: error.message };
+  }
+};

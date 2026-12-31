@@ -1,0 +1,9 @@
+{
+  "deploymentTarget": "15.0",
+  "dependencies-spms": [{
+    "name": "PresetIOSPermission",
+    "url": "https://github.com/head-js/preset-ios.git",
+    "kind": "exactVersion",
+    "version": "0.0.2"
+  }]
+}

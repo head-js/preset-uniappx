@@ -1,0 +1,48 @@
+import { PermissionOperation } from "../interface.uts";
+import { PermissionController, PermissionReason } from "PresetIOSPermission";
+import { NSDictionary } from "Foundation";
+
+function transport(reasons: PermissionReason[]): NSDictionary[] {
+  const values: NSDictionary[] = [];
+  reasons.forEach((item) => {
+    const data = {
+      permission: item.permission,
+      granted: item.granted,
+      reason: item.reason,
+      authorizationStatus: item.authorizationStatus,
+      accuracyAuthorization: item.accuracyAuthorization
+    } as UTSJSONObject;
+    values.push(data.toMap() as NSDictionary);
+  });
+  return values;
+}
+
+export const check: PermissionOperation = function (permissions, onGranted, onDenied): NSDictionary | null {
+  const controller = new PermissionController();
+  try {
+    UTSiOS.try(controller.check(permissions, onGranted = (items) => {
+      onGranted(transport(items));
+    }, onDenied = (items) => {
+      onDenied(transport(items));
+    }));
+    return null;
+  } catch (error) {
+    const data = { name: error.domain, message: error.message } as UTSJSONObject;
+    return data.toMap() as NSDictionary;
+  }
+};
+
+export const request: PermissionOperation = function (permissions, onGranted, onDenied): NSDictionary | null {
+  const controller = new PermissionController();
+  try {
+    UTSiOS.try(controller.request(permissions, onGranted = (items) => {
+      onGranted(transport(items));
+    }, onDenied = (items) => {
+      onDenied(transport(items));
+    }));
+    return null;
+  } catch (error) {
+    const data = { name: error.domain, message: error.message } as UTSJSONObject;
+    return data.toMap() as NSDictionary;
+  }
+};

@@ -1,0 +1,14 @@
+// #ifdef APP-IOS
+import { NSDictionary } from "Foundation";
+export type PermissionData = NSDictionary;
+// #endif
+// #ifdef APP-ANDROID
+export type PermissionData = UTSJSONObject;
+// #endif
+
+// Only synchronous errors use the return value. Authorization results use callbacks.
+export type PermissionOperation = (
+  permissions: string[],
+  onGranted: (reasons: PermissionData[]) => void,
+  onDenied: (reasons: PermissionData[]) => void
+) => PermissionData | null;

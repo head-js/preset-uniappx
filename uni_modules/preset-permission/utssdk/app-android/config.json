@@ -1,0 +1,7 @@
+{
+  "minSdkVersion": 26,
+  "dependencies": ["com.github.head-js.preset-android:permission:permission-0.0.3"],
+  "project": {
+    "repositories": ["maven { url 'https://jitpack.io' }"]
+  }
+}

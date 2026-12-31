@@ -1,0 +1,24 @@
+{
+  "originHash" : "11fdba1a920a2c1dbd87b7c5594efe5c8af479a1176fb7f54eb99565884aad73",
+  "pins" : [
+    {
+      "identity" : "permissionskit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sparrowcode/PermissionsKit.git",
+      "state" : {
+        "revision" : "1ccec73d2417b9c46aade552d6b2752e40e15a93",
+        "version" : "12.0.0"
+      }
+    },
+    {
+      "identity" : "preset-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/head-js/preset-ios.git",
+      "state" : {
+        "revision" : "f6e45b318e616c705b3592c89e44c23e5198ae2f",
+        "version" : "0.0.2"
+      }
+    }
+  ],
+  "version" : 3
+}
